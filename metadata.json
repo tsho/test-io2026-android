@@ -1,0 +1,6 @@
+{
+  "name": "足し算の練習",
+  "description": "小学生向けの、パステルカラーで楽しい足し算の練習アプリです。4択形式で楽しく足し算を学べます。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
